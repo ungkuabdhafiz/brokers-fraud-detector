@@ -1,0 +1,12 @@
+{
+  "created_at": "2026-02-07 19:17:01",
+  "docs_dir": "docs",
+  "embed_model": "BAAI/bge-small-en-v1.5",
+  "max_tokens": 700,
+  "overlap_tokens": 120,
+  "faiss_index": "rag_store/faiss.index",
+  "metadata": "rag_store/chunks.jsonl",
+  "dim": 384,
+  "index_type": "IndexFlatIP",
+  "note": "Vectors are normalized => inner product equals cosine similarity."
+}
